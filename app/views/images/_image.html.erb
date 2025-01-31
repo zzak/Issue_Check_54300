@@ -1,0 +1,17 @@
+<div id="<%= dom_id image %>">
+  <p>
+    <strong>Original:</strong>
+    <%= image_tag image.original if image.original.attached? %>
+  </p>
+
+  <p>
+    <strong>Tiny:</strong>
+    <%= image_tag image.original.variant(:tiny) if image.original.attached? %>
+  </p>
+
+  <p>
+    <strong>Thumb:</strong>
+    <%= image_tag image.original.variant(:thumb) if image.original.attached? %>
+  </p>
+
+</div>
